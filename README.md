@@ -70,12 +70,25 @@ mvn spring-boot:run
 ---
 
 ### **3️⃣ Running the Frontend (Angular)**
+Note that this project works on node 14, any other node version will give you an error.
+To install and use node 14:
+```sh
+mvn install 14.15.5
+npm use 14.15.5
+```
+
 Navigate to the Angular project directory (`product-webapp/webapp`) and start the development server:
 
 ```sh
 cd product-webapp/webapp
 npm install
 ng serve --open
+```
+
+Note that ng serve command assumes you have ng installed globally.
+If you do not have angular installed locally use:
+```sh
+npx ng serve --open
 ```
 
 The frontend will be available at **[http://localhost:4200](http://localhost:4200)**.
